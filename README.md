@@ -1,52 +1,81 @@
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=abhishekrbiradar&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191336824%3Fu%3Df5799af628927362aedf600576f410eb02394cc6%26v%3D4" alt="abhishekrbiradar hero visual" />
+  <img src="./assets/ab-banner.svg" alt="AB. — Abhishek R Biradar | I Build Things That Matter To The World." />
 </p>
 
-<p align="center"><b>ABHISHEK R BIRADAR</b> · Frontend or full-stack engineer<br/><sub>AI/ML Engineer | Computer Vision &amp; Data Analytics | Python • PyTorch • OpenCV • React | Building AI solutions for real-world problems 🚀</sub></p>
+<p align="center">
+  <b>ABHISHEK R BIRADAR</b> · AI / ML Engineering Student &amp; Software Developer<br/>
+  <sub>Building intelligent systems, computer vision tools, distributed Android software, and practical engineering products.</sub>
+</p>
 
-<p align="center"><a href="https://github.com/abhishekrbiradar">GitHub</a></p>
+<p align="center">
+  <a href="https://github.com/AbhishekRBiradar">
+    <img src="https://img.shields.io/badge/GITHUB-AbhishekRBiradar-0D0D0D?style=flat-square&logo=github&logoColor=FFFE00&labelColor=161616" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/abhishek-r-biradar/">
+    <img src="https://img.shields.io/badge/LINKEDIN-abhishek--r--biradar-0D0D0D?style=flat-square&logo=linkedin&logoColor=FFFE00&labelColor=161616" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/ZgJf0S6inS/">
+    <img src="https://img.shields.io/badge/LEETCODE-Profile-0D0D0D?style=flat-square&logo=leetcode&logoColor=FFFE00&labelColor=161616" alt="LeetCode" />
+  </a>
+  <a href="mailto:abhishekrbiradar908a@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-Connect-FFFE00?style=flat-square&logo=gmail&logoColor=000000&labelColor=FFFE00" alt="Email" />
+  </a>
+</p>
+
+---
+
+### `01` / ABOUT
+
+> *"Curiosity drives the build. Engineering makes it real."*
+
+I am pursuing a **B.Tech in Artificial Intelligence & Machine Learning** at **Vijaya Vittala Institute of Technology, Bengaluru**, focused on turning machine learning models and systems concepts into reliable, end-to-end software products across Python, TypeScript, and Flutter.
+
+---
+
+### `02` / ENGINEERED SYSTEMS
+
+| # | Project | Domain | Summary | Stack |
+| :--- | :--- | :--- | :--- | :--- |
+| **`01`** | [**MerchantOps AI**](https://github.com/AbhishekRBiradar/MerchantOps-AI) | `AI / ML` | Risk prediction, payment intelligence, revenue recovery simulation, and governed decision automation. | `Python` · `FastAPI` · `XGBoost` · `Streamlit` · `PostgreSQL` |
+| **`02`** | [**SmartAttend AI**](https://github.com/AbhishekRBiradar/SmartAttend-Ai) | `Computer Vision` | Automated facial recognition attendance with 512-D embeddings, vector matching, and role-based academic portals. | `Python` · `InsightFace` · `SCRFD` · `FAISS` · `React` · `Flask` · `Firebase` |
+| **`03`** | [**SunZara (सुन ज़रा)**](https://github.com/AbhishekRBiradar/SunZara) | `Mobile App` | Offline-first Android music player with native MediaStore scanning, Drift SQLite, hardware EQ, and in-app voice search. | `Flutter` · `Dart` · `Kotlin` · `Riverpod` · `Drift SQLite` |
+| **`04`** | [**SwarmMesh**](https://github.com/AbhishekRBiradar/SwarmMesh) | `Distributed Systems` | Local-first distributed work platform for nearby Android devices over Wi-Fi/hotspot without a cloud backend. | `Flutter` · `Dart` · `Android NSD` · `WebSockets` · `ML Kit` |
+| **`05`** | [**Logicommerce AI**](https://github.com/AbhishekRBiradar/Logicommerce-AI) | `Optimization` | Warehouse-to-warehouse shipment consolidation, vehicle selection, route planning, and deadline-aware dispatch. | `Python` · `Pandas` · `OR-Tools` · `XGBoost` · `Streamlit` |
+
+---
 
 <details open>
-<summary><b>📌 Top projects</b></summary>
+<summary><b><code>03</code> / TECHNICAL INDEX</b></summary>
 <br/>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=abhishekrbiradar&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191336824%3Fu%3Df5799af628927362aedf600576f410eb02394cc6%26v%3D4" alt="abhishekrbiradar projects visual" />
-</p>
-
-- [MerchantOps-AI](https://github.com/AbhishekRBiradar/MerchantOps-AI) · ★ 1 — MerchantOps AI is an autonomous AI platform that helps online merchants detect revenue risks, analyz
-- [SunZara](https://github.com/AbhishekRBiradar/SunZara) · ★ 0
-- [SwarmMesh](https://github.com/AbhishekRBiradar/SwarmMesh) · ★ 0 — SWARM MESH is an offline, local-first distributed work platform for nearby Android devices. One Lead
-- [AbhishekRBiradar](https://github.com/AbhishekRBiradar/AbhishekRBiradar) · ★ 0 — Abhishek R Biradar profile
-- [SmartAttend-Ai](https://github.com/AbhishekRBiradar/SmartAttend-Ai) · ★ 0 — SmartAttend AI — An intelligent facial recognition-based attendance management system using InsightF
-- [Logicommerce-AI](https://github.com/AbhishekRBiradar/Logicommerce-AI) · ★ 0 — An AI-powered logistics optimization platform for shipment consolidation, vehicle selection, route p
+| Category | Stack |
+| :--- | :--- |
+| **`01 — PROGRAMMING`** | `Python` · `Java` · `C` · `C++` · `TypeScript` |
+| **`02 — AI / MACHINE LEARNING`** | `XGBoost` · `YOLOv8` · `InsightFace` · `SHAP` · `OpenCV` |
+| **`03 — FRONTEND / MOBILE`** | `React` · `TypeScript` · `Flutter` · `Dart` · `HTML` · `CSS` |
+| **`04 — BACKEND / DATA`** | `FastAPI` · `Flask` · `Firebase` · `FAISS` · `Pandas` |
+| **`05 — TOOLS / INFRASTRUCTURE`** | `Git` · `GitHub` · `Docker` · `AWS fundamentals` · `Azure fundamentals` |
 
 </details>
 
-<details>
-<summary><b>🧰 Stack</b></summary>
+---
+
+<details open>
+<summary><b><code>04</code> / EDUCATION, OPERATIONS &amp; RECOGNITION</b></summary>
 <br/>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=abhishekrbiradar&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191336824%3Fu%3Df5799af628927362aedf600576f410eb02394cc6%26v%3D4" alt="abhishekrbiradar stack visual" />
-</p>
+- **EDUCATION** — B.Tech in Artificial Intelligence &amp; Machine Learning · *Vijaya Vittala Institute of Technology, Bengaluru*
+- **ACHIEVEMENT** — **VTU State-Level Hackathon — 2nd Place Winner** · *Chikkaballapur | 2026*
+- **EVENT ORGANIZATION** — **INNOVEX 2026 Project Expo** · *Department of AI &amp; ML, VVIT*
+- **SUMMITS** — **Bengaluru Tech Summit (BTS)** — *Business Delegate | 2025* · **Startup Mahakumbh** — *Future Entrepreneur | Pragati Maidan, New Delhi | 2025*
+- **OPERATIONS EXPERIENCE** — **Delhivery** — *Delivery Business Partner* *(Last-mile parcel delivery workflows &amp; logistics exposure)*
 
 </details>
 
-<details>
-<summary><b>📊 By the numbers</b></summary>
-<br/>
-
-<b>6</b> public repositories, <b>1</b> stars, <b>108</b> contributions in the last year, a longest streak of <b>7</b> days and <b>3</b> followers.
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=abhishekrbiradar&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191336824%3Fu%3Df5799af628927362aedf600576f410eb02394cc6%26v%3D4" alt="abhishekrbiradar stats visual" />
-</p>
-
-</details>
+---
 
 <details>
-<summary><b>🟩 Activity</b></summary>
+<summary><b><code>05</code> / GITHUB ACTIVITY</b></summary>
 <br/>
 
 <p align="center">
@@ -55,14 +84,8 @@
 
 </details>
 
-<details>
-<summary><b>👋 Say hello</b></summary>
-<br/>
+---
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=abhishekrbiradar&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F191336824%3Fu%3Df5799af628927362aedf600576f410eb02394cc6%26v%3D4" alt="abhishekrbiradar social visual" />
+  <sub><b>AB.</b> — Abhishek R Biradar · Bengaluru, India · <a href="https://www.instagram.com/abhishek_r_biradar/">@abhishek_r_biradar</a></sub>
 </p>
-
-</details>
-
-<p align="center"><sub>ABHISHEK R BIRADAR · Everything hub generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
