@@ -24,15 +24,15 @@
 
 ---
 
-### `01` / ABOUT
-
-> *"Curiosity drives the build. Engineering makes it real."*
-
-I am pursuing a **B.Tech in Artificial Intelligence & Machine Learning** at **Vijaya Vittala Institute of Technology, Bengaluru**, focused on turning machine learning models and systems concepts into reliable, end-to-end software products across Python, TypeScript, and Flutter.
+<p align="center">
+  <img src="./assets/ab-about.svg" alt="01 / ABOUT — Curiosity drives the build. Engineering makes it real." />
+</p>
 
 ---
 
-### `02` / ENGINEERED SYSTEMS
+<p align="center">
+  <img src="./assets/ab-systems.svg" alt="02 / ENGINEERED SYSTEMS — Live Telemetry" />
+</p>
 
 | # | Project | Domain | Summary | Stack |
 | :--- | :--- | :--- | :--- | :--- |
@@ -44,43 +44,15 @@ I am pursuing a **B.Tech in Artificial Intelligence & Machine Learning** at **Vi
 
 ---
 
-<details open>
-<summary><b><code>03</code> / TECHNICAL INDEX</b></summary>
-<br/>
-
-| Category | Stack |
-| :--- | :--- |
-| **`01 — PROGRAMMING`** | `Python` · `Java` · `C` · `C++` · `TypeScript` |
-| **`02 — AI / MACHINE LEARNING`** | `XGBoost` · `YOLOv8` · `InsightFace` · `SHAP` · `OpenCV` |
-| **`03 — FRONTEND / MOBILE`** | `React` · `TypeScript` · `Flutter` · `Dart` · `HTML` · `CSS` |
-| **`04 — BACKEND / DATA`** | `FastAPI` · `Flask` · `Firebase` · `FAISS` · `Pandas` |
-| **`05 — TOOLS / INFRASTRUCTURE`** | `Git` · `GitHub` · `Docker` · `AWS fundamentals` · `Azure fundamentals` |
-
-</details>
+<p align="center">
+  <img src="./assets/ab-stack.svg" alt="03 / TECHNICAL INDEX" />
+</p>
 
 ---
 
-<details open>
-<summary><b><code>04</code> / EDUCATION, OPERATIONS &amp; RECOGNITION</b></summary>
-<br/>
-
-- **EDUCATION** — B.Tech in Artificial Intelligence &amp; Machine Learning · *Vijaya Vittala Institute of Technology, Bengaluru*
-- **ACHIEVEMENT** — **VTU State-Level Hackathon — 2nd Place Winner** · *Chikkaballapur | 2026*
-- **EVENT ORGANIZATION** — **INNOVEX 2026 Project Expo** · *Department of AI &amp; ML, VVIT*
-- **SUMMITS** — **Bengaluru Tech Summit (BTS)** — *Business Delegate | 2025* · **Startup Mahakumbh** — *Future Entrepreneur | Pragati Maidan, New Delhi | 2025*
-- **OPERATIONS EXPERIENCE** — **Delhivery** — *Delivery Business Partner* *(Last-mile parcel delivery workflows &amp; logistics exposure)*
-
-</details>
-
----
-
-<details>
-<summary><b><code>05</code> / GITHUB ACTIVITY</b></summary>
-<br/>
-
-<details open>
-<summary><b><code>05</code> / GITHUB ACTIVITY</b></summary>
-<br/>
+<p align="center">
+  <img src="./assets/ab-activity-header.svg" alt="04 / GITHUB ACTIVITY" />
+</p>
 
 <p align="center">
   <picture>
@@ -89,9 +61,6 @@ I am pursuing a **B.Tech in Artificial Intelligence & Machine Learning** at **Vi
     <img alt="Abhishek R Biradar contribution snake" src="https://raw.githubusercontent.com/AbhishekRBiradar/AbhishekRBiradar/output/github-snake-dark.svg" />
   </picture>
 </p>
-
-</details>
-</details>
 
 ---
 
