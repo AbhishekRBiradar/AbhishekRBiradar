@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 284" width="100%" role="img" aria-label="03 / TECHNICAL INDEX">
+  <rect width="1200" height="284" fill="#0D0D0D" />
+  <rect x="1" y="1" width="1198" height="282" fill="none" stroke="#242424" stroke-width="1.5" />
+  <text x="36" y="36" font-family="'IBM Plex Mono', Consolas, ui-monospace, monospace" font-size="11.5" fill="#A0A09A" letter-spacing="2.4"><tspan fill="#FFFE00" font-weight="600">03</tspan> / TECHNICAL INDEX</text>
+  <text x="1164" y="36" text-anchor="end" font-family="'IBM Plex Mono', Consolas, ui-monospace, monospace" font-size="10.5" fill="#707070" letter-spacing="2">PRACTICAL STACK &amp; CORE FOUNDATIONS</text>
+  <line x1="36" y1="52" x2="1164" y2="52" stroke="#242424" stroke-width="1" />
+  <g transform="translate(36,56)">
+    <rect width="1128" height="42" fill="#FFFE00" fill-opacity="0"><animate attributeName="fill-opacity" values="0.09;0;0;0;0" keyTimes="0;0.2;0.4;0.8;1" dur="5s" repeatCount="indefinite" /></rect>
+    <rect width="3" height="42" fill="#FFFE00" fill-opacity="0.15"><animate attributeName="fill-opacity" values="1;0.15;0.15;0.15;0.15" keyTimes="0;0.2;0.4;0.8;1" dur="5s" repeatCount="indefinite" /></rect>
+    <text x="18" y="25" font-family="'IBM Plex Mono', monospace" font-size="11.5" fill="#FFFE00" font-weight="600">01</text>
+    <line x1="48" y1="21" x2="72" y2="21" stroke="#2E2E2E" stroke-width="1" />
+    <text x="86" y="25" font-family="'IBM Plex Mono', monospace" font-size="11.5" fill="#F2F2ED" letter-spacing="1.8">PROGRAMMING</text>
+    <text x="410" y="26" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="#A0A09A">Python · Java · C · C++ · TypeScript</text>
+    <line x1="0" y1="42" x2="1128" y2="42" stroke="#242424" stroke-width="1" />
+  </g>
+  <g transform="translate(36,99)">
+    <rect width="1128" height="42" fill="#FFFE00" fill-opacity="0"><animate attributeName="fill-opacity" values="0;0.09;0;0;0" keyTimes="0;0.2;0.4;0.8;1" dur="5s" repeatCount="indefinite" /></rect>
+    <rect width="3" height="42" fill="#FFFE00" fill-opacity="0.15"><animate attributeName="fill-opacity" values="0.15;1;0.15;0.15;0.15" keyTimes="0;0.2;0.4;0.8;1" dur="5s" repeatCount="indefinite" /></rect>
+    <text x="18" y="25" font-family="'IBM Plex Mono', monospace" font-size="11.5" fill="#FFFE00" font-weight="600">02</text>
+    <line x1="48" y1="21" x2="72" y2="21" stroke="#2E2E2E" stroke-width="1" />
+    <text x="86" y="25" font-family="'IBM Plex Mono', monospace" font-size="11.5" fill="#F2F2ED" letter-spacing="1.8">AI / MACHINE LEARNING</text>
+    <text x="410" y="26" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="#A0A09A">XGBoost · YOLOv8 · InsightFace · SHAP · OpenCV</text>
+    <line x1="0" y1="42" x2="1128" y2="42" stroke="#242424" stroke-width="1" />
+  </g>
+  <g transform="translate(36,142)">
+    <rect width="1128" height="42" fill="#FFFE00" fill-opacity="0"><animate attributeName="fill-opacity" values="0;0;0.09;0;0" keyTimes="0;0.2;0.4;0.6;1" dur="5s" repeatCount="indefinite" /></rect>
+    <rect width="3" height="42" fill="#FFFE00" fill-opacity="0.15"><animate attributeName="fill-opacity" values="0.15;0.15;1;0.15;0.15" keyTimes="0;0.2;0.4;0.6;1" dur="5s" repeatCount="indefinite" /></rect>
+    <text x="18" y="25" font-family="'IBM Plex Mono', monospace" font-size="11.5" fill="#FFFE00" font-weight="600">03</text>
+    <line x1="48" y1="21" x2="72" y2="21" stroke="#2E2E2E" stroke-width="1" />
+    <text x="86" y="25" font-family="'IBM Plex Mono', monospace" font-size="11.5" fill="#F2F2ED" letter-spacing="1.8">FRONTEND / MOBILE</text>
+    <text x="410" y="26" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="#A0A09A">React · TypeScript · Flutter · Dart · HTML · CSS</text>
+    <line x1="0" y1="42" x2="1128" y2="42" stroke="#242424" stroke-width="1" />
+  </g>
+  <g transform="translate(36,185)">
+    <rect width="1128" height="42" fill="#FFFE00" fill-opacity="0"><animate attributeName="fill-opacity" values="0;0;0;0.09;0" keyTimes="0;0.4;0.6;0.8;1" dur="5s" repeatCount="indefinite" /></rect>
+    <rect width="3" height="42" fill="#FFFE00" fill-opacity="0.15"><animate attributeName="fill-opacity" values="0.15;0.15;0.15;1;0.15" keyTimes="0;0.4;0.6;0.8;1" dur="5s" repeatCount="indefinite" /></rect>
+    <text x="18" y="25" font-family="'IBM Plex Mono', monospace" font-size="11.5" fill="#FFFE00" font-weight="600">04</text>
+    <line x1="48" y1="21" x2="72" y2="21" stroke="#2E2E2E" stroke-width="1" />
+    <text x="86" y="25" font-family="'IBM Plex Mono', monospace" font-size="11.5" fill="#F2F2ED" letter-spacing="1.8">BACKEND / DATA</text>
+    <text x="410" y="26" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="#A0A09A">FastAPI · Flask · Firebase · FAISS · Pandas</text>
+    <line x1="0" y1="42" x2="1128" y2="42" stroke="#242424" stroke-width="1" />
+  </g>
+  <g transform="translate(36,228)">
+    <rect width="1128" height="42" fill="#FFFE00" fill-opacity="0"><animate attributeName="fill-opacity" values="0;0;0;0;0.09" keyTimes="0;0.4;0.6;0.8;1" dur="5s" repeatCount="indefinite" /></rect>
+    <rect width="3" height="42" fill="#FFFE00" fill-opacity="0.15"><animate attributeName="fill-opacity" values="0.15;0.15;0.15;0.15;1" keyTimes="0;0.4;0.6;0.8;1" dur="5s" repeatCount="indefinite" /></rect>
+    <text x="18" y="25" font-family="'IBM Plex Mono', monospace" font-size="11.5" fill="#FFFE00" font-weight="600">05</text>
+    <line x1="48" y1="21" x2="72" y2="21" stroke="#2E2E2E" stroke-width="1" />
+    <text x="86" y="25" font-family="'IBM Plex Mono', monospace" font-size="11.5" fill="#F2F2ED" letter-spacing="1.8">TOOLS / INFRASTRUCTURE</text>
+    <text x="410" y="26" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="#A0A09A">Git · GitHub · Docker · AWS fundamentals · Azure fundamentals</text>
+  </g>
+</svg>
