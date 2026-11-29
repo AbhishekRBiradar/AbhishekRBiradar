@@ -34,7 +34,7 @@
   <img src="./assets/ab-systems.svg" alt="02 / ENGINEERED SYSTEMS — Live Telemetry" />
 </p>
 
-| # | Project | Domain | Summary | Stack |
+| No. | Project | Domain | Summary | Stack |
 | :--- | :--- | :--- | :--- | :--- |
 | **`01`** | [**MerchantOps AI**](https://github.com/AbhishekRBiradar/MerchantOps-AI) | `AI / ML` | Risk prediction, payment intelligence, revenue recovery simulation, and governed decision automation. | `Python` · `FastAPI` · `XGBoost` · `Streamlit` · `PostgreSQL` |
 | **`02`** | [**SmartAttend AI**](https://github.com/AbhishekRBiradar/SmartAttend-Ai) | `Computer Vision` | Automated facial recognition attendance with 512-D embeddings, vector matching, and role-based academic portals. | `Python` · `InsightFace` · `SCRFD` · `FAISS` · `React` · `Flask` · `Firebase` |
