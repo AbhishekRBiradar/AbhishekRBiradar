@@ -78,10 +78,19 @@ I am pursuing a **B.Tech in Artificial Intelligence & Machine Learning** at **Vi
 <summary><b><code>05</code> / GITHUB ACTIVITY</b></summary>
 <br/>
 
+<details open>
+<summary><b><code>05</code> / GITHUB ACTIVITY</b></summary>
+<br/>
+
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=abhishekrbiradar&theme=neon" alt="abhishekrbiradar contribution activity" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbhishekRBiradar/AbhishekRBiradar/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbhishekRBiradar/AbhishekRBiradar/output/github-snake.svg" />
+    <img alt="Abhishek R Biradar contribution snake" src="https://raw.githubusercontent.com/AbhishekRBiradar/AbhishekRBiradar/output/github-snake-dark.svg" />
+  </picture>
 </p>
 
+</details>
 </details>
 
 ---
