@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 56" width="100%" role="img" aria-label="04 / GITHUB ACTIVITY">
+  <defs>
+    <clipPath id="actClip">
+      <rect x="1" y="1" width="1198" height="54" />
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="56" fill="#0D0D0D" />
+  <rect x="1" y="1" width="1198" height="54" fill="none" stroke="#242424" stroke-width="1.5" />
+
+  <g clip-path="url(#actClip)">
+    <rect x="-180" y="53" width="180" height="2" fill="#FFFE00" fill-opacity="0.85">
+      <animate attributeName="x" values="-180;1200" dur="3.8s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <text x="36" y="33" font-family="'IBM Plex Mono', Consolas, ui-monospace, monospace" font-size="11.5" fill="#A0A09A" letter-spacing="2.4">
+    <tspan fill="#FFFE00" font-weight="600">04</tspan> / GITHUB ACTIVITY
+  </text>
+
+  <circle cx="1005" cy="29" r="3" fill="#FFFE00">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite" />
+  </circle>
+  <text x="1164" y="33" text-anchor="end" font-family="'IBM Plex Mono', Consolas, ui-monospace, monospace" font-size="10.5" fill="#707070" letter-spacing="2">
+    CONTRIBUTION GRAPH
+  </text>
+</svg>
