@@ -1,0 +1,55 @@
+name: Update Weather Dashboard
+
+on:
+  schedule:
+    # 06:00 AM IST, 12:00 PM IST, 06:00 PM IST -> 00:30, 06:30, 12:30 UTC
+    - cron: "30 0,6,12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weather-readme-update-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update-weather:
+    name: Update README Weather Forecast
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch forecast and update README.md
+        env:
+          WEATHER_API_KEY: ${{ secrets.WEATHER_API_KEY }}
+          WEATHER_CITY: ${{ vars.WEATHER_CITY || 'Bengaluru, Karnataka, India' }}
+          WEATHER_TIMEZONE: ${{ vars.WEATHER_TIMEZONE || 'Asia/Kolkata' }}
+        run: python scripts/update_weather.py
+
+      - name: Check for README changes
+        id: git_status
+        run: |
+          if [ -z "$(git status --porcelain -- README.md)" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No weather changes detected in README.md."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "Updated weather forecast detected in README.md."
+          fi
+
+      - name: Commit and push updated README
+        if: steps.git_status.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: update weather forecast in README.md"
+          git push

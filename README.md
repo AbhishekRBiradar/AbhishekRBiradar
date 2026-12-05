@@ -62,6 +62,16 @@
 
 ---
 
+<!-- WEATHER-START -->
+### 🌦️ Today's Weather Forecast in My Hometown
+
+<p>
+<b>Bengaluru, Karnataka, India</b> — <i>Automated 24-hour weather dashboard powered by <a href="https://github.com/AbhishekRBiradar/Weather">AbhishekRBiradar/Weather</a>.</i>
+</p>
+<!-- WEATHER-END -->
+
+---
+
 <p align="center">
-  <sub><b>AB.</b> — Abhishek R Biradar · Bengaluru, India · <a href="https://www.instagram.com/abhishek_r_biradar/">@abhishek_r_biradar</a></sub>
+  <sub><b>AB.</b> — Abhishek R Biradar · Bengaluru, India · <a href="https://www.instagram.com/abhishek_r_biradar/">@abhishek_r_biradar</a> · <a href="https://github.com/AbhishekRBiradar/Weather">Weather Dashboard</a></sub>
 </p>

@@ -1,0 +1,6 @@
+# This project uses only the Python 3.12+ standard library.
+# No third-party runtime dependencies are required.
+#
+# Optional on Windows if querying non-IST/non-UTC cities outside WeatherAPI's
+# offset hint and system IANA tzdata is unavailable:
+# tzdata>=2024.1
