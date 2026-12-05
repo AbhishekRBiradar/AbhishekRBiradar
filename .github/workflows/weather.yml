@@ -27,11 +27,13 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Fetch forecast and update README.md
+      - name: Fetch OpenWeatherMap forecast and update README.md
         env:
+          OPENWEATHER_API_KEY: ${{ secrets.OPENWEATHER_API_KEY }}
           WEATHER_API_KEY: ${{ secrets.WEATHER_API_KEY }}
           WEATHER_CITY: ${{ vars.WEATHER_CITY || 'Bengaluru, Karnataka, India' }}
           WEATHER_TIMEZONE: ${{ vars.WEATHER_TIMEZONE || 'Asia/Kolkata' }}
+          WEATHER_OWM_MODE: ${{ vars.WEATHER_OWM_MODE || 'auto' }}
         run: python scripts/update_weather.py
 
       - name: Check for README changes
