@@ -511,17 +511,19 @@ def parse_weather_payload(
 
 
 def render_weather_section(forecast: WeatherForecast) -> str:
-    """Render GitHub-compatible Markdown and HTML for the weather dashboard."""
+    """Render GitHub-compatible Markdown and HTML matching the reference dashboard."""
     cur = forecast.current
 
-    esc_full_loc = html.escape(cur.location_display, quote=True)
     esc_summary_loc = html.escape(cur.summary_location, quote=True)
     esc_date = html.escape(cur.date_str, quote=True)
     esc_cond = html.escape(cur.condition_text, quote=True)
     esc_icon = html.escape(cur.icon_url, quote=True)
     esc_updated = html.escape(cur.last_updated_str, quote=True)
 
-    hour_headers = "\n".join(f"<th>{html.escape(h.hour_label, quote=True)}</th>" for h in forecast.hourly)
+    hour_cells = "\n".join(
+        f'<td align="center">{html.escape(h.hour_label, quote=True)}</td>'
+        for h in forecast.hourly
+    )
     weather_cells = "\n".join(
         f'<td align="center"><img src="{html.escape(h.icon_url, quote=True)}" width="40" height="40" alt="{html.escape(h.condition_text, quote=True)}" /></td>'
         for h in forecast.hourly
@@ -540,38 +542,28 @@ def render_weather_section(forecast: WeatherForecast) -> str:
     )
 
     lines = [
-        "### 🌦️ Today's Weather Forecast in My Hometown",
-        "",
-        "<p>",
-        f'<img src="{esc_icon}" width="25" height="25" alt="{esc_cond}" />',
-        f"<b>{esc_full_loc} — {esc_date} ({esc_cond})</b>",
-        "</p>",
+        "## #Today's Weather Forecast in My Hometown",
         "",
         "<p>",
         (
-            f"<b>Temperature:</b> {cur.temp_c:.1f} °C (Feels like {cur.feelslike_c:.1f} °C) "
-            f"&middot; <b>Condition:</b> {esc_cond} "
+            f"<sub><b>Now:</b> {cur.temp_c:.1f} °C (Feels like {cur.feelslike_c:.1f} °C) "
             f"&middot; <b>Humidity:</b> {cur.humidity}% "
             f"&middot; <b>Wind:</b> {cur.wind_kph:.1f} km/h "
-            f"&middot; <sub>Last updated: {esc_updated}</sub>"
+            f"&middot; Last updated: {esc_updated}</sub>"
         ),
         "</p>",
         "",
-        "<details>",
+        "<details open>",
         (
-            f'<summary><b>{esc_summary_loc} — {esc_date} '
-            f'(<img src="{esc_icon}" width="22" height="22" alt="{esc_cond}" /> '
-            f"{esc_cond}) — View hourly weather forecast</b></summary>"
+            f'<summary><b>{esc_summary_loc} - {esc_date} '
+            f'(<img src="{esc_icon}" width="25" height="25" alt="{esc_cond}" /> '
+            f"{esc_cond})</b></summary>"
         ),
-        "<br />",
         "<table>",
-        "<thead>",
         "<tr>",
         "<th>Hour</th>",
-        hour_headers,
+        hour_cells,
         "</tr>",
-        "</thead>",
-        "<tbody>",
         "<tr>",
         "<th>Weather</th>",
         weather_cells,
@@ -588,9 +580,8 @@ def render_weather_section(forecast: WeatherForecast) -> str:
         "<th>Wind</th>",
         wind_cells,
         "</tr>",
-        "</tbody>",
         "</table>",
-        f'<div align="right"><sub>Updated at: {esc_updated} &middot; <a href="https://github.com/AbhishekRBiradar/Weather">AbhishekRBiradar/Weather</a></sub></div>',
+        f'<div align="right"><sub>Updated at: {esc_updated} - by <a href="https://github.com/AbhishekRBiradar/Weather">AbhishekRBiradar/Weather</a></sub></div>',
         "</details>",
     ]
     return "\n".join(lines)

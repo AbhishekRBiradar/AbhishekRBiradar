@@ -63,7 +63,7 @@
 ---
 
 <!-- WEATHER-START -->
-### 🌦️ Today's Weather Forecast in My Hometown
+## #Today's Weather Forecast in My Hometown
 
 <p>
 <b>Bengaluru, Karnataka, India</b> — <i>Automated 24-hour weather dashboard powered by <a href="https://github.com/AbhishekRBiradar/Weather">AbhishekRBiradar/Weather</a>.</i>
