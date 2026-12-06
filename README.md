@@ -66,7 +66,7 @@
 ## #Today's Weather Forecast in My Hometown
 
 <p>
-<sub><b>Now:</b> 19.9 °C (Feels like 19.7 °C) &middot; <b>Humidity:</b> 66% &middot; <b>Wind:</b> 7.4 km/h &middot; Last updated: 06/12/2026 22:24 IST</sub>
+<sub><b>Now:</b> 20.0 °C (Feels like 19.8 °C) &middot; <b>Humidity:</b> 67% &middot; <b>Wind:</b> 10.2 km/h &middot; Last updated: 06/12/2026 22:41 IST</sub>
 </p>
 
 <details open>
@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <th>Temperature</th>
-<td align="center">19.9 °C</td>
+<td align="center">20.0 °C</td>
 <td align="center">19.5 °C</td>
 <td align="center">18.1 °C</td>
 <td align="center">19.8 °C</td>
@@ -128,7 +128,7 @@
 <td align="center">14.3 kph</td>
 </tr>
 </table>
-<div align="right"><sub>Updated at: 06/12/2026 22:24 IST - by <a href="https://github.com/AbhishekRBiradar/Weather">AbhishekRBiradar/Weather</a></sub></div>
+<div align="right"><sub>Updated at: 06/12/2026 22:41 IST - by <a href="https://github.com/AbhishekRBiradar/Weather">AbhishekRBiradar/Weather</a></sub></div>
 </details>
 <!-- WEATHER-END -->
 
