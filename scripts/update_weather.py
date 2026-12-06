@@ -965,10 +965,14 @@ def run(argv: list[str] | None = None) -> int:
         return 0
     except WeatherUpdateError as exc:
         safe_msg = redact_secret(str(exc), api_key)
+        if os.environ.get("GITHUB_ACTIONS") == "true":
+            print(f"::error::{safe_msg}")
         print(f"[ERROR] {safe_msg}", file=sys.stderr)
         return 1
     except Exception as exc:
         safe_msg = redact_secret(str(exc), api_key)
+        if os.environ.get("GITHUB_ACTIONS") == "true":
+            print(f"::error::Unexpected failure: {type(exc).__name__}: {safe_msg}")
         print(f"[ERROR] Unexpected failure: {type(exc).__name__}: {safe_msg}", file=sys.stderr)
         return 1
 
