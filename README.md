@@ -70,69 +70,69 @@
 ## #Today's Weather Forecast in My Hometown
 
 <p>
-<sub><b>Now:</b> 18.9 °C (Feels like 18.9 °C) &middot; <b>Humidity:</b> 78% &middot; <b>Wind:</b> 11.1 km/h &middot; Last updated: 10/12/2026 09:01 IST</sub>
+<sub><b>Now:</b> 16.9 °C (Feels like 17.0 °C) &middot; <b>Humidity:</b> 90% &middot; <b>Wind:</b> 9.7 km/h &middot; Last updated: 11/12/2026 04:53 IST</sub>
 </p>
 
 <details open>
-<summary><b>Bengaluru, India - 10/12/2026 (<img src="https://openweathermap.org/img/wn/50d@2x.png" width="25" height="25" alt="Mist" /> Mist)</b></summary>
+<summary><b>Bengaluru, India - 11/12/2026 (<img src="https://openweathermap.org/img/wn/04n@2x.png" width="25" height="25" alt="Overcast Clouds" /> Overcast Clouds)</b></summary>
 <table>
 <tr>
 <th>Hour</th>
+<td align="center">05:30</td>
+<td align="center">08:30</td>
 <td align="center">11:30</td>
 <td align="center">14:30</td>
 <td align="center">17:30</td>
 <td align="center">20:30</td>
 <td align="center">23:30</td>
 <td align="center">02:30</td>
-<td align="center">05:30</td>
-<td align="center">08:30</td>
 </tr>
 <tr>
 <th>Weather</th>
-<td align="center"><img src="https://openweathermap.org/img/wn/04d@2x.png" width="40" height="40" alt="Broken Clouds" /></td>
-<td align="center"><img src="https://openweathermap.org/img/wn/04d@2x.png" width="40" height="40" alt="Broken Clouds" /></td>
-<td align="center"><img src="https://openweathermap.org/img/wn/04d@2x.png" width="40" height="40" alt="Broken Clouds" /></td>
-<td align="center"><img src="https://openweathermap.org/img/wn/04n@2x.png" width="40" height="40" alt="Broken Clouds" /></td>
-<td align="center"><img src="https://openweathermap.org/img/wn/04n@2x.png" width="40" height="40" alt="Broken Clouds" /></td>
-<td align="center"><img src="https://openweathermap.org/img/wn/03n@2x.png" width="40" height="40" alt="Scattered Clouds" /></td>
-<td align="center"><img src="https://openweathermap.org/img/wn/04n@2x.png" width="40" height="40" alt="Broken Clouds" /></td>
+<td align="center"><img src="https://openweathermap.org/img/wn/04n@2x.png" width="40" height="40" alt="Overcast Clouds" /></td>
 <td align="center"><img src="https://openweathermap.org/img/wn/04d@2x.png" width="40" height="40" alt="Overcast Clouds" /></td>
+<td align="center"><img src="https://openweathermap.org/img/wn/04d@2x.png" width="40" height="40" alt="Overcast Clouds" /></td>
+<td align="center"><img src="https://openweathermap.org/img/wn/04d@2x.png" width="40" height="40" alt="Overcast Clouds" /></td>
+<td align="center"><img src="https://openweathermap.org/img/wn/04d@2x.png" width="40" height="40" alt="Overcast Clouds" /></td>
+<td align="center"><img src="https://openweathermap.org/img/wn/04n@2x.png" width="40" height="40" alt="Overcast Clouds" /></td>
+<td align="center"><img src="https://openweathermap.org/img/wn/04n@2x.png" width="40" height="40" alt="Overcast Clouds" /></td>
+<td align="center"><img src="https://openweathermap.org/img/wn/03n@2x.png" width="40" height="40" alt="Scattered Clouds" /></td>
 </tr>
 <tr>
 <th>Condition</th>
-<td align="center">Broken Clouds</td>
-<td align="center">Broken Clouds</td>
-<td align="center">Broken Clouds</td>
-<td align="center">Broken Clouds</td>
-<td align="center">Broken Clouds</td>
-<td align="center">Scattered Clouds</td>
-<td align="center">Broken Clouds</td>
 <td align="center">Overcast Clouds</td>
+<td align="center">Overcast Clouds</td>
+<td align="center">Overcast Clouds</td>
+<td align="center">Overcast Clouds</td>
+<td align="center">Overcast Clouds</td>
+<td align="center">Overcast Clouds</td>
+<td align="center">Overcast Clouds</td>
+<td align="center">Scattered Clouds</td>
 </tr>
 <tr>
 <th>Temperature</th>
-<td align="center">20.6 °C</td>
-<td align="center">24.2 °C</td>
-<td align="center">25.7 °C</td>
+<td align="center">16.9 °C</td>
+<td align="center">17.2 °C</td>
 <td align="center">22.1 °C</td>
-<td align="center">18.1 °C</td>
-<td align="center">16.8 °C</td>
-<td align="center">14.9 °C</td>
-<td align="center">19.0 °C</td>
+<td align="center">25.1 °C</td>
+<td align="center">25.1 °C</td>
+<td align="center">21.3 °C</td>
+<td align="center">18.4 °C</td>
+<td align="center">16.6 °C</td>
 </tr>
 <tr>
 <th>Wind</th>
-<td align="center">19.9 kph</td>
-<td align="center">19.0 kph</td>
-<td align="center">15.5 kph</td>
-<td align="center">13.4 kph</td>
+<td align="center">9.0 kph</td>
+<td align="center">12.5 kph</td>
+<td align="center">17.4 kph</td>
+<td align="center">14.5 kph</td>
+<td align="center">10.0 kph</td>
+<td align="center">11.7 kph</td>
+<td align="center">12.3 kph</td>
 <td align="center">10.3 kph</td>
-<td align="center">10.8 kph</td>
-<td align="center">9.5 kph</td>
-<td align="center">14.1 kph</td>
 </tr>
 </table>
-<div align="right"><sub>Updated at: 10/12/2026 09:01 IST - by <a href="https://github.com/AbhishekRBiradar/Weather">AbhishekRBiradar/Weather</a></sub></div>
+<div align="right"><sub>Updated at: 11/12/2026 04:53 IST - by <a href="https://github.com/AbhishekRBiradar/Weather">AbhishekRBiradar/Weather</a></sub></div>
 </details>
 <!-- WEATHER-END -->
 
