@@ -16,6 +16,7 @@ concurrency:
 jobs:
   update-weather:
     name: Update README Weather Forecast
+    if: ${{ github.event_name == 'workflow_dispatch' || github.repository == format('{0}/{0}', github.repository_owner) || vars.ENABLE_WEATHER_CRON == 'true' }}
     runs-on: ubuntu-latest
 
     steps:
