@@ -70,11 +70,11 @@
 ## #Today's Weather Forecast in My Hometown
 
 <p>
-<sub><b>Now:</b> 19.8 °C (Feels like 19.5 °C) &middot; <b>Humidity:</b> 64% &middot; <b>Wind:</b> 11.1 km/h &middot; Last updated: 11/12/2026 21:09 IST</sub>
+<sub><b>Now:</b> 21.4 °C (Feels like 21.3 °C) &middot; <b>Humidity:</b> 65% &middot; <b>Wind:</b> 7.4 km/h &middot; Last updated: 12/12/2026 20:26 IST</sub>
 </p>
 
 <details open>
-<summary><b>Bengaluru, India - 11/12/2026 (<img src="https://openweathermap.org/img/wn/04n@2x.png" width="25" height="25" alt="Overcast Clouds" /> Overcast Clouds)</b></summary>
+<summary><b>Bengaluru, India - 12/12/2026 (<img src="https://openweathermap.org/img/wn/04n@2x.png" width="25" height="25" alt="Overcast Clouds" /> Overcast Clouds)</b></summary>
 <table>
 <tr>
 <th>Hour</th>
@@ -90,49 +90,49 @@
 <tr>
 <th>Weather</th>
 <td align="center"><img src="https://openweathermap.org/img/wn/04n@2x.png" width="40" height="40" alt="Overcast Clouds" /></td>
-<td align="center"><img src="https://openweathermap.org/img/wn/04n@2x.png" width="40" height="40" alt="Overcast Clouds" /></td>
+<td align="center"><img src="https://openweathermap.org/img/wn/04n@2x.png" width="40" height="40" alt="Broken Clouds" /></td>
 <td align="center"><img src="https://openweathermap.org/img/wn/04n@2x.png" width="40" height="40" alt="Broken Clouds" /></td>
 <td align="center"><img src="https://openweathermap.org/img/wn/04d@2x.png" width="40" height="40" alt="Overcast Clouds" /></td>
+<td align="center"><img src="https://openweathermap.org/img/wn/04d@2x.png" width="40" height="40" alt="Overcast Clouds" /></td>
 <td align="center"><img src="https://openweathermap.org/img/wn/04d@2x.png" width="40" height="40" alt="Broken Clouds" /></td>
-<td align="center"><img src="https://openweathermap.org/img/wn/03d@2x.png" width="40" height="40" alt="Scattered Clouds" /></td>
-<td align="center"><img src="https://openweathermap.org/img/wn/04d@2x.png" width="40" height="40" alt="Broken Clouds" /></td>
-<td align="center"><img src="https://openweathermap.org/img/wn/03n@2x.png" width="40" height="40" alt="Scattered Clouds" /></td>
+<td align="center"><img src="https://openweathermap.org/img/wn/04d@2x.png" width="40" height="40" alt="Overcast Clouds" /></td>
+<td align="center"><img src="https://openweathermap.org/img/wn/04n@2x.png" width="40" height="40" alt="Overcast Clouds" /></td>
 </tr>
 <tr>
 <th>Condition</th>
 <td align="center">Overcast Clouds</td>
+<td align="center">Broken Clouds</td>
+<td align="center">Broken Clouds</td>
+<td align="center">Overcast Clouds</td>
 <td align="center">Overcast Clouds</td>
 <td align="center">Broken Clouds</td>
 <td align="center">Overcast Clouds</td>
-<td align="center">Broken Clouds</td>
-<td align="center">Scattered Clouds</td>
-<td align="center">Broken Clouds</td>
-<td align="center">Scattered Clouds</td>
+<td align="center">Overcast Clouds</td>
 </tr>
 <tr>
 <th>Temperature</th>
-<td align="center">19.6 °C</td>
-<td align="center">17.6 °C</td>
-<td align="center">15.4 °C</td>
-<td align="center">20.4 °C</td>
-<td align="center">26.3 °C</td>
-<td align="center">28.5 °C</td>
-<td align="center">26.6 °C</td>
-<td align="center">22.4 °C</td>
+<td align="center">21.0 °C</td>
+<td align="center">18.8 °C</td>
+<td align="center">15.5 °C</td>
+<td align="center">22.1 °C</td>
+<td align="center">26.4 °C</td>
+<td align="center">29.8 °C</td>
+<td align="center">28.8 °C</td>
+<td align="center">25.6 °C</td>
 </tr>
 <tr>
 <th>Wind</th>
-<td align="center">12.2 kph</td>
+<td align="center">10.5 kph</td>
+<td align="center">9.2 kph</td>
+<td align="center">7.9 kph</td>
 <td align="center">9.6 kph</td>
-<td align="center">9.3 kph</td>
+<td align="center">10.9 kph</td>
+<td align="center">10.7 kph</td>
 <td align="center">12.3 kph</td>
-<td align="center">16.4 kph</td>
-<td align="center">17.4 kph</td>
-<td align="center">14.1 kph</td>
-<td align="center">12.9 kph</td>
+<td align="center">11.7 kph</td>
 </tr>
 </table>
-<div align="right"><sub>Updated at: 11/12/2026 21:09 IST - by <a href="https://github.com/AbhishekRBiradar/Weather">AbhishekRBiradar/Weather</a></sub></div>
+<div align="right"><sub>Updated at: 12/12/2026 20:26 IST - by <a href="https://github.com/AbhishekRBiradar/Weather">AbhishekRBiradar/Weather</a></sub></div>
 </details>
 <!-- WEATHER-END -->
 
